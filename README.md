@@ -40,7 +40,6 @@ https://github.com/user-attachments/assets/82bdaf88-6a0b-48cf-be75-c2f72e858332
 - ✔️ Integration with **government & NGO crisis response platforms**.  
 
 ## 💼 Contributors  
-- **Aachal** - [GitHub](https://github.com/vanshshah55)  
-- **Het Kothari** - [GitHub](https://github.com/hetkothari09)  
-- **Umang Prajapati** - [GitHub](https://github.com/Umang0310)  
-- **Tej Babaria** - [GitHub](https://github.com/TejBabaria)  
+- Aachal Bafna
+- Heet Ruparel
+- Diya Jain
